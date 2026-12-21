@@ -1,3 +1,2 @@
-User-agent: *
-Allow: /
-Sitemap: https://choilangkk-svg.github.io/sitemap.xml
+User-agent: Yeti
+Allow:/
